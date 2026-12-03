@@ -1,0 +1,10 @@
+{
+  "name": "Akıllı Mutfak",
+  "description": "Buzdolabı fotoğraflarından tarifler oluşturan, fiş analiz eden ve sosyal yemek, konsept, envanter ve akıllı eşleştirme sunan sosyal mutfak platformu.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
